@@ -71,6 +71,7 @@ function renderHeader(cfg = {}){
 
 function renderNav(name){
   const nav = document.getElementById('nav');
+  nav.hidden = (name === 'auth');
   nav.innerHTML = NAV.map(item => {
     if(item.ai){
       return `<button class="nav-ai" data-act="ai" aria-label="${K.t('مساعد خطوة')}">
